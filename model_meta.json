@@ -1,0 +1,71 @@
+{
+  "model": "RandomForestClassifier",
+  "n_estimators": 200,
+  "class_weight": "balanced",
+  "random_state": 42,
+  "train_test_split": "80/20 stratified",
+  "n_total": 861,
+  "n_train": 688,
+  "n_test": 173,
+  "accuracy": 0.9769,
+  "classes": {
+    "1": "Low",
+    "2": "Medium",
+    "3": "High"
+  },
+  "class_distribution": {
+    "Low": 261,
+    "Medium": 124,
+    "High": 476
+  },
+  "feature_cols": [
+    "Domain",
+    "Mobile",
+    "Desktop",
+    "Web",
+    "IoT",
+    "Date_Difference",
+    "Expected Team Size",
+    "Expected Budget"
+  ],
+  "feature_importances": {
+    "Date_Difference": 0.41517,
+    "Expected Team Size": 0.19148,
+    "Expected Budget": 0.15676,
+    "Domain": 0.13246,
+    "IoT": 0.02928,
+    "Web": 0.02783,
+    "Desktop": 0.02681,
+    "Mobile": 0.02021
+  },
+  "per_class_metrics": {
+    "Low": {
+      "precision": 0.9623,
+      "recall": 0.9808,
+      "f1_score": 0.9714,
+      "support": 52
+    },
+    "Medium": {
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1_score": 0.9796,
+      "support": 25
+    },
+    "High": {
+      "precision": 0.9792,
+      "recall": 0.9792,
+      "f1_score": 0.9792,
+      "support": 96
+    }
+  },
+  "domain_map": {
+    "1": "E-Commerce",
+    "2": "Healthcare",
+    "3": "Education",
+    "4": "Finance"
+  },
+  "platform_cols": ["Mobile", "Desktop", "Web", "IoT"],
+  "numeric_cols": ["Date_Difference", "Expected Team Size", "Expected Budget"],
+  "target_col": "Risk",
+  "dataset": "Software_Projects_Data_from_Medium-Sized_IT_Companies.csv"
+}
